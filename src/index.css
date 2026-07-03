@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f7fc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.main-container {
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+.container {
+  margin-top: 30px;
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.dashboard-card {
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  border-radius: 10px !important;
+}
+
+.form-control,
+.form-select {
+  padding: 10px;
+}
+
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table tbody tr:hover {
+  background: #eef4ff;
+}
+
+.badge {
+  font-size: 0.9rem;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.card-header {
+  border-radius: 16px 16px 0 0 !important;
+}
+
+footer {
+  margin-top: 60px;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+h2,
+h3 {
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .dashboard-card {
+    margin-bottom: 20px;
+  }
+
+  .btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .table {
+    font-size: 14px;
+  }
+}
